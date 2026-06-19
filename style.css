@@ -34,12 +34,11 @@ html {
 }
 
 body {
-     color: #46020260;
+     color: #666666;
      font-size: 14px;
-     font-family: shabnam;
+     font-family: 'Roboto', sans-serif;
      line-height: 1.80857;
      font-weight: normal;
-     direction: rtl;
 }
 
 a {
@@ -51,11 +50,6 @@ a {
      -ms-transition: all .3s ease-in-out;
      -o-transition: all .3s ease-in-out;
      transition: all .3s ease-in-out;
-     font-family: shabnam;
-}
-
-p,input,button,textarea{
-     font-family: shabnam;
 }
 
 h1,
@@ -71,8 +65,7 @@ h6 {
      font-weight: normal;
      line-height: normal;
      color: #111111;
-     margin: 0;
-     font-family: shabnam;
+     margin: 0
 }
 
 h1 {
@@ -128,7 +121,6 @@ ol {
      margin: 0px;
      padding: 0px;
      list-style: none;
-     font-family: shabnam;
 }
 
 p {
@@ -153,7 +145,6 @@ a,
      -ms-transition: all .3s ease-in-out;
      -o-transition: all .3s ease-in-out;
      transition: all .3s ease-in-out;
-     font-family: shabnam;
 }
 
 img {
@@ -273,7 +264,7 @@ button {
 /*-- costomer--*/
 
 ul.costomer {
-     float: left;
+     float: right;
 }
 
 ul.costomer li {
@@ -283,7 +274,7 @@ ul.costomer li {
 }
 
 ul.costomer li a {
-     color: #000000;
+     color: #fff;
 }
 
 
@@ -301,21 +292,19 @@ ul.costomer li a {
      background-size: cover;
      background-size: cover;
      background-position: center;
-     transform: scaleX(-1);
 }
 
 .header {
      background: transparent;
      width: 100%;
      padding: 40px 40px 40px 40px;
-     transform: scaleX(-1);
 }
 
 .logo a {
      font-size: 40px;
      font-weight: bold;
      text-transform: uppercase;
-     color: #000000;
+     color: #fff;
      line-height: 40px;
 }
 
@@ -324,14 +313,12 @@ ul.costomer li a {
      background-size: 100% 100%;
      background-repeat: no-repeat;
      padding-bottom: 90px;
-     transform: scaleX(-1);
 }
 
 .text-bg {
      max-width: 426px;
-     float: left;
+     float: right;
      width: 100%;
-     text-align: right;
 }
 
 .text-bg h1 {
@@ -345,7 +332,7 @@ ul.costomer li a {
 }
 
 .text-bg span {
-     color: #00ff48a8;
+     color: #42c366;
      font-size: 60px;
      line-height: 77px;
      font-weight: bold;
@@ -371,7 +358,7 @@ ul.costomer li a {
 }
 
 .text-bg a:hover {
-     background-color: #03ff4a;
+     background-color: #41c365;
      color: #fff;
 }
 
@@ -408,7 +395,7 @@ ul.costomer li a {
      width: 120px;
      height: 120px;
      border-radius: 77px;
-     border: #00ff48 solid 4px;
+     border: #41c365 solid 4px;
      align-items: center;
      display: flex;
      justify-content: center;
@@ -500,14 +487,14 @@ ul.costomer li a {
 .bg {
      font-size: 17px;
      background-color: transparent;
-     color: #00e63dae;
+     color: #3fbc61;
      padding: 9px 0px;
      width: 100%;
      max-width: 190px;
-     float: right;
+     float: left;
      text-align: center;
      margin-top: 20px;
-     border: #2dff65 solid 2px;
+     border: #3fbc61 solid 2px;
      text-transform: uppercase;
      font-weight: 500;
 }
@@ -558,6 +545,7 @@ ul.costomer li a {
      width: 50px;
      height: 50px;
      color: #3fbc61;
+     ff;
      display: inline-block;
      border-radius: 30px;
 }
@@ -611,7 +599,7 @@ ul.costomer li a {
 }
 
 .slider span {
-     float: left;
+     float: right;
      cursor: pointer;
      font-size: 30px;
      line-height: 29px;
@@ -621,11 +609,11 @@ ul.costomer li a {
 .asked_main .ask_box {
      max-width: 539px;
      width: 100%;
-     float: right;
+     float: left;
 }
 
 .simpaly {
-     padding: 10px 20px 10px 10px;
+     padding: 10px 10px 10px 20px;
      border: #41c365 solid 2px;
      margin-bottom: 20px;
 }
@@ -638,34 +626,30 @@ ul.costomer li a {
 }
 
 @import "bourbon";
+$white:#fff;
+$grey: #999;
 @import url(https://fonts.googleapis.com/css?family=News+Cycle);
 .slider {
-     font: 1.1em shabnam;
+     font: 1.1em 'News Cycle', sans-serif;
      padding: 1%;
-     background: white;
-     color: #000;
+     background: $grey;
+     color: $white;
      margin-bottom: 1%;
-     text-align: right;
-   
-}
-
-.slider span {
-     margin-right: .3%;
-}
-.slider a {
-     text-decoration: none;
-     color: #000;
+     span {
+          margin-right: .3%;
+     }
+     a {
+          text-decoration: none;
+          color: $white;
+     }
 }
 
 .content {
-     font: 1em shabnam;
+     font: 1em 'News Cycle', sans-serif;
      padding: 1%;
-     text-align: right;
-   
-}
-
-.content p {
-     margin-bottom: 1%;
+     p {
+          margin-bottom: 1%;
+     }
 }
 
 
@@ -675,7 +659,7 @@ ul.costomer li a {
 /** contact section **/
 
 .contact .titlepage {
-     text-align: right;
+     text-align: left;
      padding-top: 20px;
 }
 
@@ -751,8 +735,7 @@ ul.costomer li a {
 }
 
 .cont {
-     text-align: right;
-     font-family: shabnam;
+     text-align: left;
 }
 
 .cont span {
